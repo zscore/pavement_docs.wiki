@@ -7,14 +7,12 @@ routing-profile) pair. For now, we have
 
 
 Some example queries for Chicago are
-http://162.243.23.60/osrm-chi-vanilla/nearest?loc=41.891177,-87.626700
-
-http://162.243.23.60/osrm-chi-vanilla/viaroute?loc=41.891177,-87.626700&loc=41.9271,-87.7042
+* http://162.243.23.60/osrm-chi-vanilla/nearest?loc=41.891177,-87.626700
+* http://162.243.23.60/osrm-chi-vanilla/viaroute?loc=41.891177,-87.626700&loc=41.9271,-87.7042
 
 Some example queries for NYC are
-http://162.243.23.60/osrm-nyc-vanilla/nearest?loc=40.693817,-73.929769
-
-http://162.243.23.60/osrm-nyc-vanilla/viaroute?loc=40.693817,-73.929769&loc=40.723035,-73.91
+* http://162.243.23.60/osrm-nyc-vanilla/nearest?loc=40.693817,-73.929769
+* http://162.243.23.60/osrm-nyc-vanilla/viaroute?loc=40.693817,-73.929769&loc=40.723035,-73.91
 
 
 To check status of the processes from a shell session, try `sudo supervisorctl status`.
